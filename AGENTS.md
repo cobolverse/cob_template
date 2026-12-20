@@ -34,7 +34,7 @@ See `README.md` ("Make a new repository from this template").
 
 | Tool | Version | Why |
 |---|---|---|
-| GnuCOBOL (`cobc`) | 3.x (tested 3.1.2); **not** the `gnucobol4` snapshot | compiler |
+| GnuCOBOL (`cobc`) | 3.2 (Ubuntu 26.04's `gnucobol3`); **not** the `gnucobol4` snapshot | compiler |
 | Python | 3.10+ with PyYAML and jsonschema | the checks in `tools/` |
 | make, git, bash | any recent | the interface |
 | shellcheck | any | lints `scripts/` |

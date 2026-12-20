@@ -39,8 +39,9 @@ done
 if command -v cobc >/dev/null; then
   ver=$(cobc --version | head -1 | grep -oE '[0-9]+\.[0-9]+' | head -1)
   case $ver in
-    3.*) ;;
-    *) echo "cobc $ver: this repo needs GnuCOBOL 3.x (not the gnucobol4 snapshot)."
+    3.[2-9]*) ;;
+    *) echo "cobc $ver: this repo is built and tested with GnuCOBOL 3.2 (Ubuntu 26.04:"
+       echo "apt install gnucobol3; or use the devcontainer). Not the gnucobol4 snapshot."
        exit 1 ;;
   esac
 fi

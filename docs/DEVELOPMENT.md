@@ -14,6 +14,9 @@ make setup        # checks everything, apt-installs what's missing
 make validate     # should pass on a fresh clone
 ```
 
+Ubuntu 26.04 is the reference (its `gnucobol3` is GnuCOBOL 3.2; ADR-008).
+Older releases ship 3.1, which `make setup` refuses.
+
 macOS: `brew install gnucobol python make shellcheck`, then
 `pip install pyyaml jsonschema`. [mise](https://mise.jdx.dev) users can run
 `mise install` for Python, pre-commit and gitleaks (`.mise.toml`); GnuCOBOL

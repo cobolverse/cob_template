@@ -25,7 +25,7 @@ project:
   repository: https://github.com/cobolverse/cob_template
 
 toolchain:
-  cobc: ">=3.1 <4"      # GnuCOBOL 3.x (apt install gnucobol3); not gnucobol4
+  cobc: ">=3.2 <4"      # GnuCOBOL 3.2 (Ubuntu 26.04: apt install gnucobol3); not gnucobol4
   python: ">=3.10"      # the checks in tools/; PyYAML, jsonschema
   cutlass: 8d0cb2ce7bbe70806caad3c05d038e4ed01d2ca82061d25a17e2002f7c6fd21c
 

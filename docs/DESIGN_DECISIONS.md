@@ -64,3 +64,13 @@ Copilot reads `.github/agents/` and `.agents/skills/`; Claude Code reads
 `.claude/`. `tools/sync_agents.py` generates the Claude copies, and
 `make check-standard` fails if they're stale. No symlinks, which break on
 Windows checkouts.
+
+## ADR-008: GnuCOBOL 3.2 on Ubuntu 26.04
+
+**Status:** accepted, 2026-12-20
+
+The devcontainer and every CI job run Ubuntu 26.04, whose `gnucobol3`
+package is GnuCOBOL 3.2. One plain `apt install gnucobol3` gives the same
+compiler everywhere, with no PPA or source build, and 26.04 is the current
+LTS (`ubuntu-latest` on GitHub). `make setup` refuses anything older than
+3.2, and anything from the `gnucobol4` development snapshot.
