@@ -15,3 +15,4 @@ interfaces in `project.yaml` define what counts as breaking.
   agent evals and run reports, devcontainer and CI on Ubuntu 26.04 with
   GnuCOBOL 3.2, security scanning, release provenance.
 - The sample: `LUHNCHK` (Luhn check digits) and `cardchk`.
+- `AGENTS.md`: a "Project boards" section on the org's three GitHub Projects.

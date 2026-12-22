@@ -167,7 +167,6 @@ access to `cobolverse`):
   a PR). The token needs the `project` scope.
 - Link the issue in the PR (`Fixes #12`). Closed and merged items move to Done
   on their own; don't move them by hand.
-- Only a person adds to the roadmap or sets a `Target` date. Propose it instead.
 - If you can't reach the projects, carry on and say so in the PR.
 
 ## Skills and roles
