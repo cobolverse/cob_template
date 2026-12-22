@@ -149,6 +149,26 @@ person and ask.
 5. Open the PR with the template. Say what you couldn't do or didn't check.
    Don't call work done that CI hasn't verified.
 
+## Project boards
+
+Work across the org is tracked in three GitHub Projects (private, so you need
+access to `cobolverse`):
+
+| Project | Holds |
+|---|---|
+| [Cobolverse backlog](https://github.com/orgs/cobolverse/projects/2) | open issues, as a table |
+| [Cobolverse pull requests](https://github.com/orgs/cobolverse/projects/3) | pull requests, as a board |
+| [Cobolverse roadmap](https://github.com/orgs/cobolverse/projects/4) | new projects and big features, with `Start` and `Target` dates |
+
+- Before you start, look in the backlog for an issue that already covers the
+  task, and set its Status to In Progress.
+- Add every issue you open to the backlog, and every PR to the pull request
+  board: `gh project item-add 2 --owner cobolverse --url <issue-url>` (3 for
+  a PR). The token needs the `project` scope.
+- Link the issue in the PR (`Fixes #12`). Closed and merged items move to Done
+  on their own; don't move them by hand.
+- If you can't reach the projects, carry on and say so in the PR.
+
 ## Skills and roles
 
 Skills (`.agents/skills/<name>/SKILL.md`) are step-by-step procedures for one
