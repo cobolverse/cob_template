@@ -7,6 +7,10 @@ interfaces in `project.yaml` define what counts as breaking.
 
 ## [Unreleased]
 
+### Fixed
+
+- Keep full validation from recursively invoking evaluations inside the isolated grading checkout.
+
 ### Added
 
 - The template: `AGENTS.md`, `project.yaml` with its schema and checks, the
